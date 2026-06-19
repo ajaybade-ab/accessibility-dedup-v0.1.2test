@@ -1,0 +1,82 @@
+{
+  "_templateName": "json-2 (axe DevTools) — output format reference",
+  "_templateRole": "Source of overall JSON structure: top-level meta + per-issue object shape.",
+  "url": "<page url>",
+  "extensionVersion": "1.0.0",
+  "axeVersion": "4.11.1",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "<iso>",
+  "testingEndDate": "<iso>",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": { "run": false },
+  "igtSummary": [],
+  "failedRules": [
+    { "name": "<rule>", "count": 0, "mode": "manual" }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.127.1",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "<uuid>",
+    "testName": "<test name>",
+    "axeVersion": "4.11.1",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "<email>",
+    "startDate": "<iso>",
+    "endDate": "<iso>",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": "<id>",
+      "ruleId": "<rule-id>",
+      "description": "<description>",
+      "help": "<full help>",
+      "helpUrl": "<docs url>",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": true,
+      "isAdvanced": false,
+      "selector": ["<selector>"],
+      "summary": "<rule + fix + reference + background>",
+      "source": "<html>",
+      "tags": ["wcag2a"],
+      "igt": "Interactive Elements",
+      "testName": "<test name>",
+      "shareURL": "<share url>",
+      "createdAt": "<iso>",
+      "isExperimental": false,
+      "foundBy": "<email>",
+      "manifestId": "<id>",
+      "integrationUrl": null,
+      "igtId": "interactive-elements",
+      "groupId": "<group id>",
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [],
+      "remediation": null,
+      "testUrl": "<test url>",
+      "axeVersion": "4.11.1",
+      "testPageTitle": "<title>",
+      "screenshotURL": "<note: original json-2 stores ONE screenshot. Output preserves all from CSV as an array.>",
+      "relatedNodes": [],
+      "elementLabel": "<label>"
+    }
+  ]
+}

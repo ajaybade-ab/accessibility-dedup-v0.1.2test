@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Axe CSV → JSON</h1>
+    <p class="hint">Output format: <strong>json-2</strong> · Names &amp; strings: <strong>json-1</strong> · Issue count: <strong>CSV</strong></p>
+
+    <div class="section">
+      <label class="file-label" for="csvFile">
+        <span class="btn primary">Choose CSV file</span>
+        <input type="file" id="csvFile" accept=".csv,text/csv" hidden />
+      </label>
+      <div id="fileName" class="filename"></div>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div class="section">
+      <button id="exportBtn" class="btn success" disabled>Export JSON</button>
+    </div>
+
+    <details class="templates">
+      <summary>Registered templates</summary>
+      <ul>
+        <li><code>templates/json-1-template.json</code> — naming, strings, full help, screenshot array</li>
+        <li><code>templates/json-2-template.json</code> — output format / structure</li>
+      </ul>
+      <div id="templateStatus" class="muted"></div>
+    </details>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

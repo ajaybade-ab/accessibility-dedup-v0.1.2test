@@ -1,0 +1,64 @@
+{
+  "_templateName": "json-1 (axe Auditor) — output format reference",
+  "_templateRole": "Authoritative shape for axe Auditor restore/import. Pure {source, testDetails, allIssues}.",
+  "source": {
+    "productName": "axe-auditor",
+    "productComponentName": "axe-auditor",
+    "productVersion": "2.29.0"
+  },
+  "testDetails": {
+    "testId": "<uuid>",
+    "engine": "axe-core",
+    "bestPracticesEnabled": true,
+    "experimentalEnabled": false,
+    "product": "Desktop Web",
+    "release": "Retest/New Assessment",
+    "platform": "Windows/Chrome",
+    "environment": "Production",
+    "digitalAssetType": "desktop",
+    "assistiveTechnology": "NVDA",
+    "axeVersion": "4.11.1",
+    "testCaseName": "<test case>",
+    "testRunName": "<test run>",
+    "startDate": "<iso>",
+    "endDate": null,
+    "standard": "WCAG 2.2 Level AA"
+  },
+  "allIssues": [
+    {
+      "id": "<uuid from issueUrl>",
+      "issue_source": "axe Auditor",
+      "issueId": 0,
+      "ruleId": null,
+      "issue_rule": "<rule-name>",
+      "description": "<full description>",
+      "help": "<FULL fix text — Rule:, How To Fix:, Reference:, Background:>",
+      "helpUrl": null,
+      "impact": "Critical",
+      "summary": "<short headline>",
+      "type": "Accessibility",
+      "method": "Manual",
+      "status": "open",
+      "tags": null,
+      "createdAt": "<iso>",
+      "unitName": "<test unit>",
+      "testUrl": "<page url>",
+      "unitType": "Page",
+      "groupname": null,
+      "foundBy": "<email>",
+      "lastUpdatedBy": "<email>",
+      "checkpoint": "<wcag>",
+      "source": ["<element 1 html>", "<element 2 html>"],
+      "selector": ["<selector 1>", "<selector 2>"],
+      "needsReview": null,
+      "isExperimental": false,
+      "isManual": true,
+      "screenshotUrl": [
+        "<screenshot url 1>",
+        "<screenshot url 2>",
+        "<screenshot url N>"
+      ],
+      "issueUrl": "<deep link>"
+    }
+  ]
+}
