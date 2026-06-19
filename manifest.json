@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Axe CSV to JSON Converter",
+  "version": "1.0.0",
+  "description": "Convert axe Auditor CSV exports to axe DevTools JSON format. Preserves full help text and all screenshots.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Axe CSV to JSON Converter"
+  },
+  "permissions": [],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "templates/json-1-template.json",
+        "templates/json-2-template.json"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
